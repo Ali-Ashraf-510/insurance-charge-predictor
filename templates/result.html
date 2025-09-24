@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 Prediction Result</h1>
+        
+        <div class="result-card">
+            <h2>Predicted Insurance Charges</h2>
+            <div class="prediction-value">${{ prediction }}</div>
+        </div>
+        
+        <div class="input-summary">
+            <h3>Input Summary:</h3>
+            <ul>
+                <li><strong>Age:</strong> {{ age }} years</li>
+                <li><strong>Gender:</strong> {{ sex }}</li>
+                <li><strong>BMI:</strong> {{ bmi }}</li>
+                <li><strong>Children:</strong> {{ children }}</li>
+                <li><strong>Smoker:</strong> {{ smoker }}</li>
+            </ul>
+        </div>
+        
+        <div class="actions">
+            <a href="/" class="btn">Make Another Prediction</a>
+        </div>
+    </div>
+</body>
+</html>
